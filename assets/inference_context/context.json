@@ -1,0 +1,41 @@
+{
+  "source_split": "eval",
+  "seed": 950,
+  "episode": 0,
+  "frame_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "actions_between_frames": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "action_order": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "attack"
+  ]
+}
