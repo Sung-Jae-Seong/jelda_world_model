@@ -2,11 +2,15 @@
 
 🌐 LinkedIn - 📚 Technical Blog - [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1F8bLf2ubfWf9IXubImaqqp3L5VxQsAtk)
 
+[Watch the world model gameplay](assets/world_model_5s.mp4)
+
 Jelda World Model combines a Zelda-style 2D game built with the Ninja Adventure asset pack and a world model trained from scratch to generate the next game screen from recent screens and player actions.
 
 The game renders at 160×144 pixels and features procedurally generated terrain, enemies, and combat.
 
 The EDM U-Net takes four consecutive RGB frames and four actions and generates the next frame. Each action is a binary vector of up, down, left, right, and attack inputs. During play, the model generates each frame with eight Euler sampling steps.
+
+![World model inputs and output](assets/model_io.png)
 
 ## Collect and Train
 
